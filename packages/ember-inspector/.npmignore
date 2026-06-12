@@ -1,0 +1,8 @@
+# Development tooling — not needed in the published package
+babel.config.js
+ember-cli-build.js
+eslint.config.mjs
+gulpfile.js
+testem.js
+scripts/
+tests/
